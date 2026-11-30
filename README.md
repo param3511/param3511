@@ -3,15 +3,15 @@
 </p>
 
 <p align="center">
-  <a href="https://hostfog.com"><img src="https://img.shields.io/badge/Website-hostfog.com-d87858?style=for-the-badge" alt="Website"></a>
+  <a href="https://hostfog.io"><img src="https://img.shields.io/badge/Website-hostfog.io-d87858?style=for-the-badge" alt="Website"></a>
   <a href="https://github.com/hostfog"><img src="https://img.shields.io/badge/GitHub-hostfog-24292f?style=for-the-badge&logo=github" alt="HostFog on GitHub"></a>
   <a href="https://www.youtube.com/@hostfog"><img src="https://img.shields.io/badge/YouTube-@hostfog-ff0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
-  <a href="mailto:contact@hostfog.com"><img src="https://img.shields.io/badge/Email-contact@hostfog.com-555?style=for-the-badge" alt="Email"></a>
+  <a href="mailto:contact@hostfog.io"><img src="https://img.shields.io/badge/Email-contact@hostfog.io-555?style=for-the-badge" alt="Email"></a>
 </p>
 
 ## About
 
-I'm the founder of **[HostFog Ltd](https://hostfog.com)**, a London software
+I'm the founder of **[HostFog Ltd](https://hostfog.io)**, a London software
 company making the tools people use to build, host and run websites. I've been
 a full stack developer since 2018, and I lead HostFog's products from the
 server engine to the screen.
@@ -23,10 +23,10 @@ enough to run for the next 20 years.
 
 | Product | What it does |
 | --- | --- |
-| **[HF Panel](https://hostfog.com)** | Web hosting control panel for Linux servers. Server Admin, Reseller and Control Panel, with Mail, Files, DB Studio and a full API. |
-| **[HF Local](https://hostfog.com/software/)** | Free desktop app for building websites on your own computer. Windows, macOS and Linux. |
-| **[HF Connect](https://hostfog.com/software/)** | Free SSH, SFTP and FTP client in one window. |
-| **[HF Tunnel](https://hostfog.com/software/)** | Puts a site on your computer online in one click at `name.hostfog.io`. Free, no account. |
+| **[HF Panel](https://hostfog.io)** | Web hosting control panel for Linux servers. Server Admin, Reseller and Control Panel, with Mail, Files, DB Studio and a full API. |
+| **[HF Local](https://hostfog.io/software/)** | Free desktop app for building websites on your own computer. Windows, macOS and Linux. |
+| **[HF Connect](https://hostfog.io/software/)** | Free SSH, SFTP and FTP client in one window. |
+| **[HF Tunnel](https://hostfog.io/software/)** | Puts a site on your computer online in one click at `name.hostfog.io`. Free, no account. |
 
 ## Open source
 
@@ -62,5 +62,5 @@ All MIT licensed. Issues and pull requests are welcome.
 ---
 
 <p align="center">
-  <sub>HostFog Ltd · London, United Kingdom · <a href="https://hostfog.com">hostfog.com</a></sub>
+  <sub>HostFog Ltd · London, United Kingdom · <a href="https://hostfog.io">hostfog.io</a></sub>
 </p>
